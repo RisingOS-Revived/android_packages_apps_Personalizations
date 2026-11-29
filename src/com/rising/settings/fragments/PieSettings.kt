@@ -24,7 +24,7 @@ class PieSettings : SettingsPreferenceFragment() {
         private const val ITEMS = "pie_items"
         private const val APPS = "pie_apps"
         private const val APP_ICON_PACK = "pie_app_icon_pack"
-        private const val APP_COUNT = 6
+        private const val APP_COUNT = 12
         private const val DEFAULT_ITEMS = "back,home,recents,notifications,flashlight,screenshot,power"
         private const val NONE = "none"
         private const val SLOT_COUNT = 9
@@ -94,6 +94,15 @@ class PieSettings : SettingsPreferenceFragment() {
                 appSlots.add(pref)
             }
             updateAppSlots()
+            findPreference<Preference>("pie_apps_mode")?.setOnPreferenceChangeListener { _, value ->
+                updateAppRingVisibility(mode = value.toString().toIntOrNull())
+                true
+            }
+            findPreference<Preference>("pie_apps_limit")?.setOnPreferenceChangeListener { _, value ->
+                updateAppRingVisibility(limit = value.toString().toIntOrNull())
+                true
+            }
+            updateAppRingVisibility()
         }
     }
 
@@ -102,6 +111,15 @@ class PieSettings : SettingsPreferenceFragment() {
         updateAppearanceVisibility()
         updateSlots(readItems())
         updateAppSlots()
+        updateAppRingVisibility()
+    }
+
+    private fun updateAppRingVisibility(mode: Int? = null, limit: Int? = null) {
+        val resolver = context?.contentResolver ?: return
+        val selectedMode = mode ?: Settings.System.getIntForUser(resolver, "pie_apps_mode", 0, UserHandle.USER_CURRENT)
+        val selectedLimit = (limit ?: Settings.System.getIntForUser(resolver, "pie_apps_limit", 6, UserHandle.USER_CURRENT)).coerceIn(6, APP_COUNT)
+        findPreference<Preference>("pie_recent_order")?.isVisible = selectedMode == 1
+        appSlots.forEachIndexed { index, pref -> pref.isVisible = selectedMode == 0 && index < selectedLimit }
     }
 
     private fun updateAppearanceVisibility(selected: Int? = null) {

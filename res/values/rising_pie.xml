@@ -15,6 +15,10 @@
     <string name="rising_pie_second_color">Second color</string>
     <string name="rising_pie_glow_intensity">Glow intensity</string>
     <string name="rising_pie_clock">Clock and battery above Pie</string>
+    <string name="rising_pie_clock_pill">Clock background</string>
+    <string name="rising_pie_clock_pill_summary">Show a pill matching the selected Pie appearance</string>
+    <string name="rising_pie_ring_spacing">Ring spacing</string>
+    <string name="rising_pie_ring_spacing_summary">Add space between Pie rings</string>
     <string name="rising_pie_size">Pie size</string>
     <string name="rising_pie_hold">Hold duration</string>
     <string name="rising_pie_edge_width">Edge sensitivity</string>
@@ -30,14 +34,22 @@
     <string-array name="rising_pie_zone_values" translatable="false"><item>0</item><item>1</item><item>2</item></string-array>
     <string-array name="rising_pie_style_entries"><item>Classic</item><item>Glass</item><item>Neon glow</item><item>Dual neon glow</item><item>Color</item><item>Dual color</item></string-array>
     <string-array name="rising_pie_style_values" translatable="false"><item>2</item><item>1</item><item>0</item><item>3</item><item>4</item><item>5</item></string-array>
-    <string-array name="rising_pie_slice_entries"><item>None</item><item>Back</item><item>Home</item><item>Recents</item><item>Notifications</item><item>Flashlight</item><item>Screenshot</item><item>Power menu</item><item>Assistant</item><item>Camera</item></string-array>
-    <string-array name="rising_pie_slice_values" translatable="false"><item>none</item><item>back</item><item>home</item><item>recents</item><item>notifications</item><item>flashlight</item><item>screenshot</item><item>power</item><item>assistant</item><item>camera</item></string-array>
-    <string name="rising_pie_apps_enabled">Show app shortcut ring</string>
-    <string name="rising_pie_apps_enabled_summary">Show selected apps in a third ring</string>
-    <string name="rising_pie_apps_title">App shortcuts · third ring</string>
+    <string-array name="rising_pie_slice_entries"><item>None</item><item>Back</item><item>Home</item><item>Recents</item><item>Notifications</item><item>Flashlight</item><item>Screenshot</item><item>Power menu</item><item>Assistant</item><item>Camera</item><item>Wi-Fi</item><item>Bluetooth</item><item>Rotation lock</item><item>Do Not Disturb</item></string-array>
+    <string-array name="rising_pie_slice_values" translatable="false"><item>none</item><item>back</item><item>home</item><item>recents</item><item>notifications</item><item>flashlight</item><item>screenshot</item><item>power</item><item>assistant</item><item>camera</item><item>wifi</item><item>bluetooth</item><item>rotation</item><item>dnd</item></string-array>
+    <string name="rising_pie_apps_enabled">Enable for Third Ring</string>
+    <string name="rising_pie_apps_enabled_summary">Show app shortcuts or recent apps in a third ring</string>
+    <string name="rising_pie_apps_title">Third Ring Slices</string>
     <string name="rising_pie_app_slot">App shortcut %1$d</string>
     <string name="rising_pie_app_none">None</string>
     <string name="rising_pie_app_choose">Choose an app</string>
     <string name="rising_pie_icon_pack_title">App icon pack</string>
     <string name="rising_pie_icon_pack_default">Default app icons</string>
+    <string name="rising_pie_apps_mode">Third ring content</string>
+    <string-array name="rising_pie_apps_mode_entries"><item>Custom app shortcuts</item><item>Recent apps</item></string-array>
+    <string-array name="rising_pie_apps_mode_values" translatable="false"><item>0</item><item>1</item></string-array>
+    <string name="rising_pie_apps_limit">Maximum app slices</string>
+    <string name="rising_pie_apps_limit_summary">Choose how many app slices fit in the third ring</string>
+    <string name="rising_pie_recent_order">Recent app order</string>
+    <string-array name="rising_pie_recent_order_entries"><item>Most recent at top</item><item>Most recent at bottom</item></string-array>
+    <string-array name="rising_pie_recent_order_values" translatable="false"><item>0</item><item>1</item></string-array>
 </resources>
