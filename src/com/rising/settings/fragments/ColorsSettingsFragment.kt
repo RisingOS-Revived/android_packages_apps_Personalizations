@@ -165,8 +165,10 @@ class ColorsSettingsFragment : SettingsPreferenceFragment(),
             toneShiftLight?.value = json.optDouble("_tone_shift_light", 0.0).toInt()
             toneShiftDark?.value  = json.optDouble("_tone_shift_dark",  0.0).toInt()
 
-            val hasSecondarySeed = json.has("_secondary_seed_color")
-                    && json.optString("_secondary_seed_color", "").isNotEmpty()
+            val hasSecondarySeed = json.optBoolean(
+                "_secondary_seed_enabled",
+                json.has("_secondary_seed_color") && json.optString("_secondary_seed_color", "").isNotEmpty()
+            )
             useSecondarySeed.isChecked = hasSecondarySeed
         } catch (e: Exception) {
             e.printStackTrace()
@@ -183,10 +185,7 @@ class ColorsSettingsFragment : SettingsPreferenceFragment(),
             }
             KEY_USE_SECONDARY_SEED -> {
                 val enabled = newValue as Boolean
-                if (!enabled) {
-                    // Clear secondary seed from JSON when the switch is turned off.
-                    applySecondarySeedEnabled(false)
-                }
+                applySecondarySeedEnabled(enabled)
                 updateSecondarySeedDependency(enabled)
                 return true
             }
@@ -433,6 +432,7 @@ class ColorsSettingsFragment : SettingsPreferenceFragment(),
             val argb = color.toArgb()
             val hexColor = String.format("%06X", 0xFFFFFF and argb)
             json.put("_secondary_seed_color", hexColor)
+            json.put("_secondary_seed_enabled", true)
             applySettings(json)
         } catch (e: Exception) {
             e.printStackTrace()
@@ -442,12 +442,11 @@ class ColorsSettingsFragment : SettingsPreferenceFragment(),
     private fun applySecondarySeedEnabled(enabled: Boolean) {
         try {
             val json = getCurrentSettings()
+            json.put("_secondary_seed_enabled", enabled)
             if (enabled) {
-                if (!json.has("_secondary_seed_color")) {
+                if (!json.has("_secondary_seed_color") || json.optString("_secondary_seed_color", "").isEmpty()) {
                     json.put("_secondary_seed_color", "FF5500")
                 }
-            } else {
-                json.remove("_secondary_seed_color")
             }
             applySettings(json)
         } catch (e: Exception) {
