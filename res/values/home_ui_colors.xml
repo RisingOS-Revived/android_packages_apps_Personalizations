@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Only names the Settings app already uses. They follow the wallpaper and dark mode on their own. No hex here. -->
+<resources>
+    <!-- Pill behind the arrow and the profile photo -->
+    <color name="home_pill">@color/settingslib_materialColorSecondaryContainer</color>
+    <color name="home_on_pill">@color/settingslib_materialColorOnSecondaryContainer</color>
+    <!-- Battery and storage cards: same as the rows of the list -->
+    <color name="home_card">@color/settingslib_materialColorSurfaceBright</color>
+    <color name="home_text">@color/settingslib_materialColorOnSurface</color>
+    <color name="home_text_secondary">@color/settingslib_materialColorOnSurfaceVariant</color>
+    <!-- Empty part of both bars: same as the screen background -->
+    <color name="home_track">@color/settingslib_materialColorSurfaceContainer</color>
+    <!-- Filled part of both bars -->
+    <color name="home_battery_bar">@color/settingslib_materialColorPrimary</color>
+    <color name="home_storage_bar">@color/settingslib_materialColorPrimary</color>
+    <!-- Section titles -->
+    <color name="home_section_title">@color/settingslib_materialColorPrimary</color>
+    <!-- Google icon only: the icon circle Settings already uses for Apps -->
+    <color name="homepage_google_background">@color/homepage_blue_bg</color>
+    <color name="homepage_google_foreground">@color/homepage_blue_fg</color>
+</resources>

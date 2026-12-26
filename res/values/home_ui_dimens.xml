@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Header, only in Rising Style. Measured from the end of the status bar: pill at 47dp, cards at 150dp -->
+    <dimen name="home_header_margin_top">55dp</dimen>
+    <dimen name="home_header_margin_bottom">47dp</dimen>
+    <!-- Pill -->
+    <dimen name="home_pill_height">56dp</dimen>
+    <dimen name="home_pill_width_photo">56dp</dimen>
+    <dimen name="home_pill_width_closed">108dp</dimen>
+    <dimen name="home_pill_width_open_max">220dp</dimen>
+    <dimen name="home_pill_inset">4dp</dimen>
+    <dimen name="home_pill_photo">48dp</dimen>
+    <dimen name="home_pill_text_start">19dp</dimen>
+    <dimen name="home_pill_text_end">14dp</dimen>
+    <dimen name="home_pill_text_size">15sp</dimen>
+    <!-- Battery and storage cards -->
+    <dimen name="home_cards_margin_horizontal">16dp</dimen>
+    <dimen name="home_cards_gap">8dp</dimen>
+    <dimen name="home_card_radius">20dp</dimen>
+    <dimen name="home_card_padding_horizontal">16dp</dimen>
+    <dimen name="home_card_padding_top">14dp</dimen>
+    <dimen name="home_card_padding_bottom">15dp</dimen>
+    <dimen name="home_card_icon">28dp</dimen>
+    <dimen name="home_card_icon_gap">8dp</dimen>
+    <dimen name="home_card_title_size">14sp</dimen>
+    <dimen name="home_card_number_size">37sp</dimen>
+    <dimen name="home_card_unit_size">14sp</dimen>
+    <dimen name="home_card_number_margin_top">14dp</dimen>
+    <dimen name="home_card_number_margin_bottom">12dp</dimen>
+    <dimen name="home_card_footer_size">11.5sp</dimen>
+    <dimen name="home_card_footer_margin_top">9dp</dimen>
+    <!-- Bars: both use the same 14dp height -->
+    <dimen name="home_bar_height">14dp</dimen>
+    <dimen name="home_wave_stroke">5dp</dimen>
+    <dimen name="home_wave_length">18dp</dimen>
+    <dimen name="home_wave_amplitude">3dp</dimen>
+    <dimen name="home_wave_gap">4dp</dimen>
+    <dimen name="home_wave_dot">3dp</dimen>
+    <dimen name="home_storage_gap">4dp</dimen>
+    <dimen name="home_storage_radius_outer">7dp</dimen>
+    <dimen name="home_storage_radius_inner">3dp</dimen>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (без Expressive)</string>
+    <string name="home_greeting">Здравейте, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">Устройство</string>
+    <string name="home_section_personal">Лични</string>
+    <string name="home_section_help">Помощ</string>
+    <string name="home_battery_charging">Зарежда се</string>
+    <string name="home_battery_discharging">Разрежда се</string>
+    <string name="home_battery_full">Напълно заредено</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> свободни</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> използвани</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> общо</string>
+    <string name="home_google_summary">Услуги и предпочитания</string>
+</resources>

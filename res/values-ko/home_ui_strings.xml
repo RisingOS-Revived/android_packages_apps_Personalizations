@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (Expressive 없음)</string>
+    <string name="home_greeting">안녕하세요, <xliff:g id="name" example="João">%1$s</xliff:g>님</string>
+    <string name="home_section_device">기기</string>
+    <string name="home_section_personal">개인</string>
+    <string name="home_section_help">고객센터</string>
+    <string name="home_battery_charging">충전 중</string>
+    <string name="home_battery_discharging">방전 중</string>
+    <string name="home_battery_full">완전히 충전됨</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> 남음</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> 사용됨</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> 전체</string>
+    <string name="home_google_summary">서비스 및 환경설정</string>
+</resources>

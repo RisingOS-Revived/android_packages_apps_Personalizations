@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (tanpa Expressive)</string>
+    <string name="home_greeting">Halo, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">Perangkat</string>
+    <string name="home_section_personal">Pribadi</string>
+    <string name="home_section_help">Bantuan</string>
+    <string name="home_battery_charging">Mengisi daya</string>
+    <string name="home_battery_discharging">Mengosongkan</string>
+    <string name="home_battery_full">Baterai Terisi Penuh</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> kosong</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> digunakan</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> total</string>
+    <string name="home_google_summary">Layanan &amp; preferensi</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising风格 (无 Expressive)</string>
+    <string name="home_greeting">你好，<xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">设备</string>
+    <string name="home_section_personal">个人</string>
+    <string name="home_section_help">帮助</string>
+    <string name="home_battery_charging">正在充电</string>
+    <string name="home_battery_discharging">正在放电</string>
+    <string name="home_battery_full">已充满电</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> 可用</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> 已用</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> 总容量</string>
+    <string name="home_google_summary">服务和偏好设置</string>
+</resources>

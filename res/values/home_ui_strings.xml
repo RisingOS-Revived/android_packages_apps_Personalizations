@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- The other two section titles already exist: wireless_networks_settings_title and header_category_system. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (No Expressive)</string>
+    <string name="home_greeting">Hello, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">Device</string>
+    <string name="home_section_personal">Personal</string>
+    <string name="home_section_help">Help</string>
+    <string name="home_battery_charging">Charging</string>
+    <string name="home_battery_discharging">Discharging</string>
+    <string name="home_battery_full">Fully charged</string>
+    <!-- Next to the big number: "151" + "GB free" -->
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> free</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> used</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> total</string>
+    <string name="home_google_title" translatable="false">Google</string>
+    <string name="home_google_summary">Services &amp; preferences</string>
+</resources>

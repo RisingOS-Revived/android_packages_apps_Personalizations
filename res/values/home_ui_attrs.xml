@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <declare-styleable name="HomeBarView">
+        <!-- true draws the battery wave, false the storage bar -->
+        <attr name="homeWave" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="HomeFlowRow">
+        <attr name="homeGap" format="dimension" />
+        <!-- true pushes the second text to the end -->
+        <attr name="homeSpread" format="boolean" />
+    </declare-styleable>
+</resources>

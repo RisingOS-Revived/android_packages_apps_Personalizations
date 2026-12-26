@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Measures that come from the ones in home_ui_dimens.xml -->
+<resources>
+    <!-- Closed pill + its margin + 8dp -->
+    <dimen name="home_title_size">25sp</dimen>
+    <dimen name="home_card_number_line">40sp</dimen>
+    <dimen name="home_title_margin_end">132dp</dimen>
+    <!-- Left side of the closed pill: 108dp - 48dp photo - 4dp inset -->
+    <dimen name="home_pill_arrow_width">56dp</dimen>
+    <dimen name="home_pill_arrow_margin_end">52dp</dimen>
+    <dimen name="home_pill_arrow_padding_start">7dp</dimen>
+    <dimen name="home_pill_title_gap">8dp</dimen>
+    <dimen name="home_pill_text_min">48dp</dimen>
+    <dimen name="home_card_unit_gap">5dp</dimen>
+    <dimen name="home_card_percent_gap">2dp</dimen>
+    <dimen name="home_card_footer_gap">8dp</dimen>
+    <dimen name="home_section_title_size">14sp</dimen>
+    <dimen name="home_section_padding_horizontal">32dp</dimen>
+    <dimen name="home_section_padding_top">24dp</dimen>
+    <dimen name="home_section_padding_bottom">8dp</dimen>
+</resources>

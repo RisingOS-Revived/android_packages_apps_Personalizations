@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (Expressive ছাড়া)</string>
+    <string name="home_greeting">হ্যালো, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">ডিভাইস</string>
+    <string name="home_section_personal">ব্যক্তিগত</string>
+    <string name="home_section_help">সহায়তা</string>
+    <string name="home_battery_charging">চার্জ হচ্ছে</string>
+    <string name="home_battery_discharging">চার্জ কমছে</string>
+    <string name="home_battery_full">সম্পূর্ণ চার্জ আছে</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> খালি</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> ব্যবহৃত</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> মোট</string>
+    <string name="home_google_summary">পরিষেবা ও পছন্দ</string>
+</resources>

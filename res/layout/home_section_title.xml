@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Title of a category in the Rising Style: as the SettingsLib one, but aligned with the icons -->
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/home_section_padding_horizontal"
+    android:paddingTop="@dimen/home_section_padding_top"
+    android:paddingBottom="@dimen/home_section_padding_bottom">
+
+    <TextView
+        android:id="@android:id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="viewStart"
+        android:textColor="@color/home_section_title"
+        android:textFontWeight="500"
+        android:textSize="@dimen/home_section_title_size" />
+</FrameLayout>

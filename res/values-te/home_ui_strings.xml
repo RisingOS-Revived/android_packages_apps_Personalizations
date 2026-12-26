@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (Expressive లేకుండా)</string>
+    <string name="home_greeting">హలో, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">పరికరం</string>
+    <string name="home_section_personal">వ్యక్తిగతం</string>
+    <string name="home_section_help">సహాయం</string>
+    <string name="home_battery_charging">ఛార్జ్ అవుతోంది</string>
+    <string name="home_battery_discharging">డిశ్చార్జ్ అవుతోంది</string>
+    <string name="home_battery_full">పూర్తి ఛార్జ్ అయింది</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> ఖాళీ</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> వాడారు</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> మొత్తం</string>
+    <string name="home_google_summary">సర్వీసులు, ప్రాధాన్యతలు</string>
+</resources>

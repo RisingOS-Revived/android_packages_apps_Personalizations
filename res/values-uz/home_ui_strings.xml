@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (Expressivesiz)</string>
+    <string name="home_greeting">Salom, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">Qurilma</string>
+    <string name="home_section_personal">Shaxsiy</string>
+    <string name="home_section_help">Yordam</string>
+    <string name="home_battery_charging">Quvvat olmoqda</string>
+    <string name="home_battery_discharging">Quvvat sarflanmoqda</string>
+    <string name="home_battery_full">Toʻliq quvvatlandi</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> bo‘sh</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> band</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> jami</string>
+    <string name="home_google_summary">Xizmatlar va parametrlar</string>
+</resources>

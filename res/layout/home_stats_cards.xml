@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Battery and storage cards of the Rising Style -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/home_cards_margin_horizontal">
+
+    <LinearLayout
+        android:id="@+id/home_battery_card"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/bg_home_card"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/home_card_padding_horizontal"
+        android:paddingTop="@dimen/home_card_padding_top"
+        android:paddingBottom="@dimen/home_card_padding_bottom">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/home_card_icon"
+                android:layout_height="@dimen/home_card_icon"
+                android:layout_marginEnd="@dimen/home_card_icon_gap"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_homepage_battery" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/power_usage_summary_title"
+                android:textAlignment="viewStart"
+                android:textColor="@color/home_text"
+                android:textFontWeight="500"
+                android:textSize="@dimen/home_card_title_size" />
+        </LinearLayout>
+
+        <com.android.settings.utils.HomeFlowRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_number_margin_top"
+            android:layout_marginBottom="@dimen/home_card_number_margin_bottom"
+            app:homeGap="@dimen/home_card_percent_gap">
+
+            <TextView
+                android:id="@+id/home_battery_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:letterSpacing="-0.04"
+                android:textColor="@color/home_text"
+                android:textFontWeight="500"
+                android:textSize="@dimen/home_card_number_size" />
+
+            <TextView
+                android:id="@+id/home_battery_unit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/home_text_secondary"
+                android:textFontWeight="500"
+                android:textSize="@dimen/home_card_unit_size" />
+        </com.android.settings.utils.HomeFlowRow>
+
+        <com.android.settings.utils.HomeBarView
+            android:id="@+id/home_battery_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/home_bar_height"
+            android:importantForAccessibility="no"
+            app:homeWave="true" />
+
+        <com.android.settings.utils.HomeFlowRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_footer_margin_top"
+            app:homeGap="@dimen/home_card_footer_gap"
+            app:homeSpread="true">
+
+            <TextView
+                android:id="@+id/home_battery_start"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="@dimen/home_card_footer_size" />
+
+            <TextView
+                android:id="@+id/home_battery_end"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="@dimen/home_card_footer_size" />
+        </com.android.settings.utils.HomeFlowRow>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/home_storage_card"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/home_cards_gap"
+        android:layout_weight="1"
+        android:background="@drawable/bg_home_card"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/home_card_padding_horizontal"
+        android:paddingTop="@dimen/home_card_padding_top"
+        android:paddingBottom="@dimen/home_card_padding_bottom">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/home_card_icon"
+                android:layout_height="@dimen/home_card_icon"
+                android:layout_marginEnd="@dimen/home_card_icon_gap"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_homepage_storage" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/storage_label"
+                android:textAlignment="viewStart"
+                android:textColor="@color/home_text"
+                android:textFontWeight="500"
+                android:textSize="@dimen/home_card_title_size" />
+        </LinearLayout>
+
+        <com.android.settings.utils.HomeFlowRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_number_margin_top"
+            android:layout_marginBottom="@dimen/home_card_number_margin_bottom"
+            app:homeGap="@dimen/home_card_unit_gap">
+
+            <TextView
+                android:id="@+id/home_storage_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:letterSpacing="-0.04"
+                android:textColor="@color/home_text"
+                android:textFontWeight="500"
+                android:textSize="@dimen/home_card_number_size" />
+
+            <TextView
+                android:id="@+id/home_storage_unit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/home_text_secondary"
+                android:textFontWeight="500"
+                android:textSize="@dimen/home_card_unit_size" />
+        </com.android.settings.utils.HomeFlowRow>
+
+        <com.android.settings.utils.HomeBarView
+            android:id="@+id/home_storage_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/home_bar_height"
+            android:importantForAccessibility="no"
+            app:homeWave="false" />
+
+        <com.android.settings.utils.HomeFlowRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_footer_margin_top"
+            app:homeGap="@dimen/home_card_footer_gap"
+            app:homeSpread="true">
+
+            <TextView
+                android:id="@+id/home_storage_start"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="@dimen/home_card_footer_size" />
+
+            <TextView
+                android:id="@+id/home_storage_end"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="@dimen/home_card_footer_size" />
+        </com.android.settings.utils.HomeFlowRow>
+    </LinearLayout>
+</LinearLayout>

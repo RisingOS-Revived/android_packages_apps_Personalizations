@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (ບໍ່ມີ Expressive)</string>
+    <string name="home_greeting">ສະບາຍດີ, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">ອຸປະກອນ</string>
+    <string name="home_section_personal">ສ່ວນຕົວ</string>
+    <string name="home_section_help">ຊ່ວຍເຫຼືອ</string>
+    <string name="home_battery_charging">ກຳລັງສາກໄຟ</string>
+    <string name="home_battery_discharging">ກຳລັງໃຊ້ແບັດເຕີຣີ</string>
+    <string name="home_battery_full">ສາກເຕັມແລ້ວ</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> ຫວ່າງ</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> ໃຊ້ແລ້ວ</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> ທັງໝົດ</string>
+    <string name="home_google_summary">ບໍລິການ ແລະ ການຕັ້ງຄ່າ</string>
+</resources>

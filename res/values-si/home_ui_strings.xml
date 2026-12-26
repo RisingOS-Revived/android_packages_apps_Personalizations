@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_dashboard_style_4">Rising Style (Expressive නොමැතිව)</string>
+    <string name="home_greeting">ආයුබෝවන්, <xliff:g id="name" example="João">%1$s</xliff:g></string>
+    <string name="home_section_device">උපාංගය</string>
+    <string name="home_section_personal">පුද්ගලික</string>
+    <string name="home_section_help">උදවු</string>
+    <string name="home_battery_charging">ආරෝපණය වෙමින්</string>
+    <string name="home_battery_discharging">විසර්ජනය වේ</string>
+    <string name="home_battery_full">සම්පූර්ණයෙන් ආරෝපණ වී ඇත</string>
+    <string name="home_storage_free"><xliff:g id="unit" example="GB">%1$s</xliff:g> හිස්</string>
+    <string name="home_storage_used"><xliff:g id="size" example="105 GB">%1$s</xliff:g> භාවිතයි</string>
+    <string name="home_storage_total"><xliff:g id="size" example="256 GB">%1$s</xliff:g> එකතුව</string>
+    <string name="home_google_summary">සේවා සහ මනාප</string>
+</resources>

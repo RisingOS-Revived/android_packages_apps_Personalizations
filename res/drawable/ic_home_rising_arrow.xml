@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Arrow of the pill. Opens the Rising settings. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18.4dp"
+    android:height="23dp"
+    android:viewportWidth="76"
+    android:viewportHeight="95"
+    android:tint="@color/home_on_pill">
+    <group android:translateX="-9" android:translateY="-13">
+        <path
+            android:strokeColor="@android:color/white"
+            android:strokeWidth="10"
+            android:strokeLineJoin="round"
+            android:pathData="M15 19.4 79.2 58.9 64 70.9 67.5 101C61 93 54 89 46 89 39 89 33 92.5 26.5 101.5Z" />
+    </group>
+</vector>

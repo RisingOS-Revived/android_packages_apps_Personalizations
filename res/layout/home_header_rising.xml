@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The RisingOS_Revived Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Header of the Rising Style. The margins are in the ViewStub that loads it. -->
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.android.settings.utils.SettingsDashboardTextView
+        android:id="@+id/home_title"
+        style="@style/HomepageTitleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginEnd="@dimen/home_title_margin_end"
+        android:paddingStart="16dp"
+        android:letterSpacing="-0.034"
+        android:text="@string/settings_label"
+        android:textFontWeight="500"
+        android:textSize="@dimen/home_title_size"
+        android:textStyle="normal" />
+
+    <com.android.settings.utils.HomePillView
+        android:id="@+id/home_pill"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/home_pill_height"
+        android:layout_gravity="center_vertical"
+        android:layout_marginEnd="@dimen/avatar_margin_end">
+
+        <TextView
+            android:id="@+id/home_pill_greeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start|center_vertical"
+            android:ellipsize="end"
+            android:importantForAccessibility="no"
+            android:letterSpacing="-0.01"
+            android:singleLine="true"
+            android:textColor="@color/home_on_pill"
+            android:textFontWeight="500"
+            android:textSize="@dimen/home_pill_text_size"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/home_pill_arrow"
+            android:layout_width="@dimen/home_pill_arrow_width"
+            android:layout_height="match_parent"
+            android:layout_gravity="end"
+            android:layout_marginEnd="@dimen/home_pill_arrow_margin_end"
+            android:accessibilityTraversalAfter="@id/home_title"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/rising_settings_title"
+            android:paddingStart="@dimen/home_pill_arrow_padding_start"
+            android:scaleType="center"
+            android:src="@drawable/ic_home_rising_arrow" />
+
+        <com.android.settings.utils.AvatarImageView
+            android:id="@+id/home_pill_photo"
+            android:layout_width="@dimen/home_pill_photo"
+            android:layout_height="@dimen/home_pill_photo"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="@dimen/home_pill_inset"
+            android:accessibilityTraversalAfter="@id/home_pill_arrow"
+            android:contentDescription="@string/search_bar_account_avatar_content_description"
+            android:foreground="@drawable/home_photo_ripple" />
+    </com.android.settings.utils.HomePillView>
+</FrameLayout>
