@@ -54,7 +54,7 @@ class Clock : OptimizedSettingsFragment(), Preference.OnPreferenceChangeListener
         private const val CLOCK_DATE_POSITION = "status_bar_clock_date_position"
         private const val CLOCK_DATE_STYLE = "status_bar_clock_date_style"
         private const val CLOCK_DATE_FORMAT = "status_bar_clock_date_format"
-        private const val CLOCK_SECONDS = "status_bar_clock_seconds"
+        private const val CLOCK_SECONDS = "clock_seconds"
 
         private const val CLOCK_DATE_STYLE_LOWERCASE = 1
         private const val CLOCK_DATE_STYLE_UPPERCASE = 2
