@@ -2879,4 +2879,7 @@
     <string name="battery_discharging">Descarregando</string>
     <string name="storage_card_used">usado</string>
     <string name="storage_available">Disponível</string>
+    <!-- Animation engine time -->
+    <string name="disable_animation_engine_time_title">Desativar o tempo das animações no motor</string>
+    <string name="disable_animation_engine_time_summary">Faz as animações do sistema rodarem completas, sem cortes, em celulares antigos</string>
 </resources>

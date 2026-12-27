@@ -58,6 +58,13 @@
             android:summary="@string/idle_manager_summary"
             android:defaultValue="false" />
 
+        <!-- Animation engine time -->
+        <com.android.settings.preferences.SystemSettingSwitchPreference
+            android:key="disable_animation_engine_time"
+            android:title="@string/disable_animation_engine_time_title"
+            android:summary="@string/disable_animation_engine_time_summary"
+            android:defaultValue="false" />
+
         <com.android.settings.preferences.GlobalSettingSwitchPreference
             android:key="screenshot_flash_enabled"
             android:title="@string/screenshot_flash_title"

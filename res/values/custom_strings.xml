@@ -3493,6 +3493,10 @@
     <string name="idle_manager_title">Idle manager</string>
     <string name="idle_manager_summary">Stop all non-essential background processes when the device is idle</string>
 
+    <!-- Animation engine time -->
+    <string name="disable_animation_engine_time_title">Disable Animations Time in Engine</string>
+    <string name="disable_animation_engine_time_summary">Makes the System Animations Run Completely without Cuts in Old Phones</string>
+
     <!-- Settings New design Circle cards  -->
     <string name="battery_fully_charged">Fully charged</string>
     <string name="battery_charging">Charging</string>
